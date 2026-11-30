@@ -24,6 +24,13 @@
       "value": 47.97207447
     },
     {
+      "upstream": "Axonry/pr181-qwen3.5-2b",
+      "params_b": 2.27,
+      "dataset": "TIGER-Lab/MMLU-Pro",
+      "task": "mmlu_pro",
+      "value": 66.74700798
+    },
+    {
       "upstream": "Axonry/pr81-qwen3.5-0.8b",
       "params_b": 0.87,
       "dataset": "TIGER-Lab/MMLU-Pro",
