@@ -258,6 +258,13 @@
       "value": 4.87
     },
     {
+      "upstream": "Trelis/streaming-transcription-1",
+      "params_b": 2.35,
+      "dataset": "hf-audio/open-asr-leaderboard",
+      "task": "mean_wer",
+      "value": 6.17
+    },
+    {
       "upstream": "distil-whisper/distil-large-v3.5",
       "params_b": 0.76,
       "dataset": "hf-audio/open-asr-leaderboard",
