@@ -209,6 +209,13 @@
       "value": 70.8
     },
     {
+      "upstream": "Allinsama/OpenMOSS-Team__MOSS-Transcribe-Diarize",
+      "params_b": 0.91,
+      "dataset": "hf-audio/open-asr-leaderboard",
+      "task": "mean_wer",
+      "value": 5.17
+    },
+    {
       "upstream": "CohereLabs/cohere-transcribe-03-2026",
       "params_b": 2.07,
       "dataset": "hf-audio/open-asr-leaderboard",
