@@ -481,6 +481,21 @@
       "dataset": "hf-audio/open-asr-leaderboard",
       "task": "mean_wer",
       "value": 7.03
+    },
+    {
+      "upstream": "Qwen/Qwen3.5-4B",
+      "params_b": 4.66,
+      "dataset": "llamaindex/ExtractBench",
+      "task": "mean",
+      "value": 82.43,
+      "gguf_repo": "ggml-org/Qwen3.5-4B-GGUF"
+    },
+    {
+      "upstream": "numind/NuExtract3",
+      "params_b": 4.54,
+      "dataset": "llamaindex/ExtractBench",
+      "task": "mean",
+      "value": 82.35
     }
   ],
   "note": "Small models with upstream results on gate benchmarks that are not candidates yet. For maintainer review; never used for selection."
