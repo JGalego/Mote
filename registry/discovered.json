@@ -343,13 +343,6 @@
       "gguf_repo": "ggml-org/Voxtral-Mini-3B-2507-GGUF"
     },
     {
-      "upstream": "moondream/parakeet-redux",
-      "params_b": 0.15,
-      "dataset": "hf-audio/open-asr-leaderboard",
-      "task": "mean_wer",
-      "value": 6.05
-    },
-    {
       "upstream": "moondream/parakeet-ultra",
       "params_b": 0.63,
       "dataset": "hf-audio/open-asr-leaderboard",
